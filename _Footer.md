@@ -1,4 +1,3 @@
-<div dir="rtl">
 
 ### מרכז יום ותיקי מטה יהודה – מערכת ניהול
 
@@ -42,4 +41,3 @@ npm install
 
 npm run dev
 
-</div>
