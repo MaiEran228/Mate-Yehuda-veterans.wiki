@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 ### מרכז יום ותיקי מטה יהודה – מערכת ניהול
 
 #### אודות הפרויקט
@@ -39,3 +41,5 @@ cd Mate-Yehuda-veterans
 npm install
 
 npm run dev
+
+</div>
