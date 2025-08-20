@@ -38,6 +38,15 @@
 
 
 ## משימות נוספות שהיו במצגת של אלידעת - HANDOVER
+### הוראות התקנה
+<img width="429" height="415" alt="image" src="https://github.com/user-attachments/assets/d8506a00-c915-4a13-b7a4-dbda3d5ecd50" />
+<img width="399" height="579" alt="image" src="https://github.com/user-attachments/assets/2f6e6670-7067-4c2f-8e29-66deaa19224d" />
+
+### תיעוד טכני של מבנה הקוד
+<img width="420" height="606" alt="image" src="https://github.com/user-attachments/assets/04e8941c-bef4-44d6-8b60-0b18db8d1894" />
+<img width="401" height="554" alt="image" src="https://github.com/user-attachments/assets/585a033c-5a24-4087-888c-94a316337b90" />
+<img width="411" height="238" alt="image" src="https://github.com/user-attachments/assets/3719bede-554f-450b-9499-03ee01da344a" />
+
 
  
 </div>
